@@ -1,0 +1,20 @@
+BLACKCUBE BENCHMARK
+Date/time: 2026-12-22_12-00-35
+GPU: GPU VENDOR 0x1002 DEVICE 0x15e7
+CPU: AMD Ryzen 7 7730U with Radeon Graphics
+Resolution: 1920 x 1080
+Completed: NO
+Simulated power spikes: ON
+CPU score: 10447.07
+GPU score (FPS): 211.97
+Microstutters: 354
+Stutters: 2
+Average frame time (ms): 4.72
+Elapsed seconds: 100.33
+Average CPU usage (%): 34.53
+Average GPU usage (%): 98.70
+Average CPU temperature (C): 71.39
+Average GPU temperature (C): 58.96
+CPU power (W): -1.00
+GPU power (W): 18.00
+RAM bandwidth (GB/s): 6.56
